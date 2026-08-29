@@ -1,2 +1,1 @@
-# catchGame
-catchGame https://ismailselimzade.github.io/CatchGame/
+https://ismailselimzade.github.io/CatchGame/
